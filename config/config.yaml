@@ -1,0 +1,18 @@
+columns_to_use: ['target', 'TaxaDeUtilizacaoDeLinhasNaoGarantidas', 'Idade',
+       'NumeroDeVezes30-59DiasAtrasoNaoPior', 'TaxaDeEndividamento',
+       'RendaMensal', 'NumeroDeLinhasDeCreditoEEmprestimosAbertos',
+       'NumeroDeVezes90DiasAtraso', 'NumeroDeEmprestimosOuLinhasImobiliarias',
+       'NumeroDeVezes60-89DiasAtrasoNaoPior', 'NumeroDeDependentes']
+
+train_dataset: 'train.csv'
+test_dataset: 'test.csv'
+
+target_name: "target"
+test_size: 0.33
+random_state: 42
+
+
+var_imputer: ['RendaMensal', 'NumeroDeDependentes']
+var_discretizer: ['TaxaDeUtilizacaoDeLinhasNaoGarantidas', 'TaxaDeEndividamento', 'RendaMensal']
+
+model_name: 'modelo.joblib'
